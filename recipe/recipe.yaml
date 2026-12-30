@@ -25,13 +25,16 @@ requirements:
     - python >=${{ python_min }}
     - fsspec >=0.7.5
     - httpx
-    # httpx[http2]
+    # start httpx[http2]
     - h2 >=3,<5
+    # end httpx[http2]
     - authlib
 
 tests:
   - python:
-      python_version: ${{ python_min }}.*
+      python_version:
+        - ${{ python_min }}.*
+        - "*"
       imports:
         - msgraphfs
       pip_check: true

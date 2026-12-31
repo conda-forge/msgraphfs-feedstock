@@ -1,6 +1,6 @@
 context:
   name: msgraphfs
-  version: "0.5.1"
+  version: "0.5.2"
 
 package:
   name: ${{ name|lower }}
@@ -8,7 +8,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/${{ name }}-${{ version }}.tar.gz
-  sha256: d427fa6c36a4f303a1f7b3a8b44f61becdae5f67114b939a51d4570fced19223
+  sha256: cc0a535b66db8fc1438613a5136a9d059941abf7f7febaf38d4580aa39bf5b66
 
 build:
   script: python -m pip install . -vv
